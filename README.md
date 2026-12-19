@@ -1,6 +1,6 @@
 # PixelMart – Digital Product Marketplace (Client)
 
-Buy and sell UI kits, fonts, e-books, templates and more. Buyers pay with SSLCommerz and download files privately; sellers earn 90% of every sale; admins moderate everything.
+Buy and sell UI kits, fonts, e-books, templates and more. Buyers pay with Stripe and download files privately; sellers earn 90% of every sale; admins moderate everything.
 
 - **Live site:** https://YOUR-CLIENT.vercel.app *(replace after deploy)*
 - **Server repo:** https://github.com/TunazzinaEmma2002/pixelmart-server

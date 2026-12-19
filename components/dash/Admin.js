@@ -107,7 +107,7 @@ export function AdminPayments() {
   const dq = useDebounced(q);
   const s = useFetch("/admin/payments", { auth: true, params: { page, status, q: dq } });
   return (
-    <div><PageHeader title="Payments" text="Verified through the SSLCommerz validator" />
+    <div><PageHeader title="Payments" text="Verified with Stripe Checkout" />
       <Filters q={q} onQ={(v) => { setQ(v); setPage(1); }} placeholder="Transaction ID"><select className="input w-40" value={status} onChange={(e) => { setStatus(e.target.value); setPage(1); }} aria-label="Status">{["all", "paid", "initiated", "failed", "cancelled"].map((r) => <option key={r}>{r}</option>)}</select></Filters>
       <List s={s}><Table empty="No payments" rows={s.data || []} cols={[{ h: "Transaction", r: (p) => <code className="text-xs">{p.tranId}</code> }, { h: "Buyer", r: (p) => p.buyerEmail }, { h: "Amount", r: (p) => money(p.amount) }, { h: "Gateway", r: (p) => p.gateway }, { h: "Date", r: (p) => dateText(p.createdAt) }, { h: "Status", r: (p) => <StatusChip s={p.status} /> }]} /></List>
       <Pagination pagination={s.pagination} onPage={setPage} />

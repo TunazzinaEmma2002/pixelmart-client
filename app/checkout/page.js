@@ -42,8 +42,8 @@ export default function Checkout() {
           <div className="flex justify-between text-sm"><span className="text-muted">Subtotal</span><span>{money(subtotal)}</span></div>
           <div className="flex justify-between text-sm"><span className="text-muted">Discount</span><span>- {money(subtotal - total)}</span></div>
           <div className="flex justify-between border-t border-dashed border-line pt-2 text-lg font-extrabold"><span>Final</span><span>{money(total)}</span></div>
-          <button onClick={pay} disabled={busy} className="btn btn-primary mt-2 w-full">{busy ? <Spinner size={14} /> : <Lock size={15} />}Pay with SSLCommerz</button>
-          <p className="flex items-center gap-1.5 text-xs text-muted"><ShieldCheck size={14} />bKash, Nagad, Rocket and cards. You will return here after paying.</p></div>
+          <button onClick={pay} disabled={busy} className="btn btn-primary mt-2 w-full">{busy ? <Spinner size={14} /> : <Lock size={15} />}Pay with Stripe</button>
+          <p className="flex items-center gap-1.5 text-xs text-muted"><ShieldCheck size={14} />Secure card payment by Stripe (test mode). Use card 4242 4242 4242 4242, any future date, any CVC. Charged in USD at ৳120 = $1.</p></div>
       </div>
     </div>
   );

@@ -106,7 +106,7 @@ export function Creators({ creators }) {
 }
 
 export function Why() {
-  const items = [[ShieldCheck, "Secure payments", "Every payment is verified with SSLCommerz before your file unlocks."], [Download, "Instant private downloads", "Files are private. Only the buyer who paid can download them."], [BadgeCheck, "Reviewed by admins", "Each product is checked before it goes live."], [Sparkles, "AI recommendations", "Tell us what you are building and get the right assets."]];
+  const items = [[ShieldCheck, "Secure payments", "Every payment is verified with Stripe before your file unlocks."], [Download, "Instant private downloads", "Files are private. Only the buyer who paid can download them."], [BadgeCheck, "Reviewed by admins", "Each product is checked before it goes live."], [Sparkles, "AI recommendations", "Tell us what you are building and get the right assets."]];
   return (
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {items.map(([I, t, d], i) => (
@@ -152,7 +152,7 @@ export function CtaBand() {
 export function Steps() {
   return (
     <ol className="grid gap-4 md:grid-cols-3">
-      {[["Find", "Search or ask our AI assistant for the perfect asset."], ["Pay", "Check out safely with SSLCommerz (bKash, Nagad, cards)."], ["Download", "Your file unlocks instantly in your dashboard."]].map(([t, d], i) => (
+      {[["Find", "Search or ask our AI assistant for the perfect asset."], ["Pay", "Check out safely with Stripe (card payment)."], ["Download", "Your file unlocks instantly in your dashboard."]].map(([t, d], i) => (
         <Reveal key={t} delay={i * 0.08}><li className="card flex gap-4 p-5"><span className="font-display text-4xl font-extrabold text-indigo">{i + 1}</span><div><h3 className="font-display text-lg font-bold">{t}</h3><p className="text-sm text-muted">{d}</p></div></li></Reveal>
       ))}
     </ol>
