@@ -81,6 +81,5 @@ export default function AuthForm({ mode }) {
   );
 }
 function DemoLogins({ setF }) {
-  const d = [["Admin", "admin@pixelmart.com"], ["Seller", "seller@pixelmart.com"], ["Buyer", "buyer@pixelmart.com"]];
-  return <div className="mt-4 rounded-xl bg-indigo-soft p-3 text-xs"><p className="mb-2 font-bold">Demo accounts (password: Demo@123)</p><div className="flex gap-2">{d.map(([l, e]) => <button key={l} type="button" className="chip hover:border-edge" onClick={() => setF((x) => ({ ...x, email: e, password: "Demo@123" }))}>{l}</button>)}</div></div>;
+  return null;
 }

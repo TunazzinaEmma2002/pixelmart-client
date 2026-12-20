@@ -2,9 +2,19 @@
 
 Buy and sell UI kits, fonts, e-books, templates and more. Buyers pay with Stripe and download files privately; sellers earn 90% of every sale; admins moderate everything.
 
-- **Live site:** https://YOUR-CLIENT.vercel.app *(replace after deploy)*
+- **Live site:** https://pixelmart-client-silk.vercel.app
+- **Live API (server):** https://pixelmart-server-kohl.vercel.app
 - **Server repo:** https://github.com/TunazzinaEmma2002/pixelmart-server
-- **Admin login:** admin@pixelmart.com / Demo@123 *(also seller@pixelmart.com and buyer@pixelmart.com, same password)*
+
+## Demo accounts
+
+| Role | Email | Password |
+|---|---|---|
+| Admin | admin@pixelmart.com | Demo@123 |
+| Seller | seller@pixelmart.com | Demo@123 |
+| Buyer | buyer@pixelmart.com | Demo@123 |
+
+**Test payment (Stripe test mode):** card `4242 4242 4242 4242`, any future expiry date, any CVC. No real money is charged.
 
 ## Features
 - Roles: **Admin / Seller / Buyer** (everyone starts as Buyer, Google login too). Password rule: upper + lower case, min 6 characters.
